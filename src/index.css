@@ -1,0 +1,33 @@
+.chat-app {
+  font-family: "Inter", sans-serif;
+}
+
+.chat-sidebar {
+  background-color: #fafafa;
+}
+
+.chat-item:hover {
+  background-color: #f0f0f0;
+}
+
+.chat-avatar {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.chat-body {
+  background-color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
